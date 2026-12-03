@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D 浮島小鎮：p5.js + three.js</title>
+  <style>
+    /* 移除預設邊距並隱藏捲軸 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #8fd3e0;
+    }
+  </style>
+  <!-- 載入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+  <!-- 載入 Three.js r149 (透過 jsdelivr 穩定載入，支援 CapsuleGeometry 與全域 THREE) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+</head>
+<body>
+  <!-- 先載入場景與角色模組 -->
+  <script src="scene.js"></script>
+  <!-- 再載入 p5.js 主程式與攝影機互動 -->
+  <script src="sketch.js"></script>
+</body>
+</html>
